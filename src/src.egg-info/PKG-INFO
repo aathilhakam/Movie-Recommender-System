@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: src
+Version: 0.1.0
+Summary: A package for streaming lists
+Author: AATHIL HAKAM
+Author-email: mailtohakkam@gmail.com
+Requires-Python: >=3.6
+Description-Content-Type: text/markdown
+Requires-Dist: streamlist
+Dynamic: author
+Dynamic: author-email
+Dynamic: description-content-type
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
